@@ -1,0 +1,9 @@
+# Data files
+*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
